@@ -1,0 +1,98 @@
+2026-12-26 14:35:26,739 trace=a1ca4634 span=Supervisor Routing type=agent status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 14:35:54,161 trace=a1ca4634 span=ollama_chat type=generation status=ok dur=27420ms tokens=263 cost=0.0 err=-
+2026-12-26 14:35:54,162 trace=a1ca4634 span=requirements_attempt type=span status=ok dur=27422ms tokens=- cost=- err=-
+2026-12-26 14:35:54,162 trace=a1ca4634 span=Requirement Analysis type=agent status=ok dur=27423ms tokens=- cost=- err=-
+2026-12-26 14:35:54,164 trace=a1ca4634 span=Supervisor Routing type=agent status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 14:35:54,167 trace=a1ca4634 span=kb_search type=tool status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 14:35:54,169 trace=a1ca4634 span=retrieval_attempt type=span status=ok dur=3ms tokens=- cost=- err=-
+2026-12-26 14:35:54,169 trace=a1ca4634 span=Knowledge Retrieval type=agent status=ok dur=3ms tokens=- cost=- err=-
+2026-12-26 14:35:54,170 trace=a1ca4634 span=Supervisor Routing type=agent status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 14:36:21,245 trace=a1ca4634 span=ollama_chat type=generation status=ok dur=27071ms tokens=358 cost=0.0 err=-
+2026-12-26 14:36:21,245 trace=a1ca4634 span=design_attempt type=span status=ok dur=27074ms tokens=- cost=- err=-
+2026-12-26 14:36:21,246 trace=a1ca4634 span=Solution Design type=agent status=ok dur=27074ms tokens=- cost=- err=-
+2026-12-26 14:36:21,249 trace=a1ca4634 span=Supervisor Routing type=agent status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 14:36:21,251 trace=a1ca4634 span=Finalize type=agent status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 14:36:21,254 trace=a1ca4634 span=solution_design_workflow type=chain status=ok dur=54522ms tokens=- cost=- err=-
+2026-12-26 14:38:08,818 trace=06fef337 span=Supervisor Routing type=agent status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 14:38:23,255 trace=06fef337 span=ollama_chat type=generation status=ok dur=14431ms tokens=271 cost=0.0 err=-
+2026-12-26 14:38:23,256 trace=06fef337 span=requirements_attempt type=span status=ok dur=14435ms tokens=- cost=- err=-
+2026-12-26 14:38:23,256 trace=06fef337 span=Requirement Analysis type=agent status=ok dur=14436ms tokens=- cost=- err=-
+2026-12-26 14:38:23,257 trace=06fef337 span=Supervisor Routing type=agent status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 14:38:23,261 trace=06fef337 span=kb_search type=tool status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 14:38:23,261 trace=06fef337 span=retrieval_attempt type=span status=ok dur=2ms tokens=- cost=- err=-
+2026-12-26 14:38:23,262 trace=06fef337 span=Knowledge Retrieval type=agent status=ok dur=3ms tokens=- cost=- err=-
+2026-12-26 14:38:23,263 trace=06fef337 span=Supervisor Routing type=agent status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 14:39:02,062 trace=06fef337 span=ollama_chat type=generation status=ok dur=38796ms tokens=425 cost=0.0 err=-
+2026-12-26 14:39:02,063 trace=06fef337 span=design_attempt type=span status=ok dur=38798ms tokens=- cost=- err=-
+2026-12-26 14:39:02,063 trace=06fef337 span=Solution Design type=agent status=ok dur=38799ms tokens=- cost=- err=-
+2026-12-26 14:39:02,065 trace=06fef337 span=Supervisor Routing type=agent status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 14:39:02,071 trace=06fef337 span=Finalize type=agent status=ok dur=2ms tokens=- cost=- err=-
+2026-12-26 14:39:02,073 trace=06fef337 span=solution_design_workflow type=chain status=ok dur=53271ms tokens=- cost=- err=-
+2026-12-26 14:41:17,735 trace=0b1dced1 span=Supervisor Routing type=agent status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 14:41:31,859 trace=0b1dced1 span=ollama_chat type=generation status=ok dur=14122ms tokens=272 cost=0.0 err=-
+2026-12-26 14:41:31,860 trace=0b1dced1 span=requirements_attempt type=span status=ok dur=14124ms tokens=- cost=- err=-
+2026-12-26 14:41:31,860 trace=0b1dced1 span=Requirement Analysis type=agent status=ok dur=14125ms tokens=- cost=- err=-
+2026-12-26 14:41:31,862 trace=0b1dced1 span=Supervisor Routing type=agent status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 14:41:31,864 trace=0b1dced1 span=kb_search type=tool status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 14:41:31,865 trace=0b1dced1 span=retrieval_attempt type=span status=ok dur=2ms tokens=- cost=- err=-
+2026-12-26 14:41:31,865 trace=0b1dced1 span=Knowledge Retrieval type=agent status=ok dur=2ms tokens=- cost=- err=-
+2026-12-26 14:41:31,867 trace=0b1dced1 span=Supervisor Routing type=agent status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 14:42:02,839 trace=0b1dced1 span=ollama_chat type=generation status=ok dur=30970ms tokens=445 cost=0.0 err=-
+2026-12-26 14:42:02,840 trace=0b1dced1 span=design_attempt type=span status=ok dur=30972ms tokens=- cost=- err=-
+2026-12-26 14:42:02,840 trace=0b1dced1 span=Solution Design type=agent status=ok dur=30972ms tokens=- cost=- err=-
+2026-12-26 14:42:02,841 trace=0b1dced1 span=Supervisor Routing type=agent status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 14:42:02,843 trace=0b1dced1 span=Finalize type=agent status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 14:42:02,843 trace=0b1dced1 span=solution_design_workflow type=chain status=ok dur=45114ms tokens=- cost=- err=-
+2026-12-26 14:42:22,833 trace=3b3fe241 span=Supervisor Routing type=agent status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 14:42:37,502 trace=3b3fe241 span=ollama_chat type=generation status=ok dur=14665ms tokens=262 cost=0.0 err=-
+2026-12-26 14:42:37,504 trace=3b3fe241 span=requirements_attempt type=span status=ok dur=14668ms tokens=- cost=- err=-
+2026-12-26 14:42:37,505 trace=3b3fe241 span=Requirement Analysis type=agent status=ok dur=14670ms tokens=- cost=- err=-
+2026-12-26 14:42:37,507 trace=3b3fe241 span=Supervisor Routing type=agent status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 14:42:37,510 trace=3b3fe241 span=kb_search type=tool status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 14:42:37,512 trace=3b3fe241 span=retrieval_attempt type=span status=ok dur=3ms tokens=- cost=- err=-
+2026-12-26 14:42:37,514 trace=3b3fe241 span=Knowledge Retrieval type=agent status=ok dur=5ms tokens=- cost=- err=-
+2026-12-26 14:42:37,516 trace=3b3fe241 span=Supervisor Routing type=agent status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 14:42:50,809 trace=3b3fe241 span=ollama_chat type=generation status=ok dur=13287ms tokens=305 cost=0.0 err=-
+2026-12-26 14:42:50,811 trace=3b3fe241 span=design_attempt type=span status=error dur=13291ms tokens=- cost=- err=AgentError: LLM returned no usable recommendations
+2026-12-26 14:42:59,872 trace=3b3fe241 span=ollama_chat type=generation status=ok dur=9059ms tokens=314 cost=0.0 err=-
+2026-12-26 14:42:59,874 trace=3b3fe241 span=design_attempt type=span status=error dur=9062ms tokens=- cost=- err=AgentError: LLM returned no usable recommendations
+2026-12-26 14:43:08,752 trace=3b3fe241 span=ollama_chat type=generation status=ok dur=8876ms tokens=314 cost=0.0 err=-
+2026-12-26 14:43:08,754 trace=3b3fe241 span=design_attempt type=span status=error dur=8879ms tokens=- cost=- err=AgentError: LLM returned no usable recommendations
+2026-12-26 14:43:08,757 trace=3b3fe241 span=Solution Design type=agent status=ok dur=31237ms tokens=- cost=- err=-
+2026-12-26 14:43:08,760 trace=3b3fe241 span=Supervisor Routing type=agent status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 14:43:08,763 trace=3b3fe241 span=Finalize type=agent status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 14:43:08,766 trace=3b3fe241 span=solution_design_workflow type=chain status=ok dur=45942ms tokens=- cost=- err=-
+2026-12-26 14:43:33,919 trace=299842d4 span=Supervisor Routing type=agent status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 14:43:47,621 trace=299842d4 span=ollama_chat type=generation status=ok dur=13699ms tokens=258 cost=0.0 err=-
+2026-12-26 14:43:47,623 trace=299842d4 span=requirements_attempt type=span status=ok dur=13702ms tokens=- cost=- err=-
+2026-12-26 14:43:47,624 trace=299842d4 span=Requirement Analysis type=agent status=ok dur=13704ms tokens=- cost=- err=-
+2026-12-26 14:43:47,626 trace=299842d4 span=Supervisor Routing type=agent status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 14:43:47,630 trace=299842d4 span=kb_search type=tool status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 14:43:47,632 trace=299842d4 span=retrieval_attempt type=span status=ok dur=4ms tokens=- cost=- err=-
+2026-12-26 14:43:47,632 trace=299842d4 span=Knowledge Retrieval type=agent status=ok dur=4ms tokens=- cost=- err=-
+2026-12-26 14:43:47,634 trace=299842d4 span=Supervisor Routing type=agent status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 14:44:22,945 trace=299842d4 span=ollama_chat type=generation status=ok dur=35305ms tokens=467 cost=0.0 err=-
+2026-12-26 14:44:22,946 trace=299842d4 span=design_attempt type=span status=ok dur=35310ms tokens=- cost=- err=-
+2026-12-26 14:44:22,946 trace=299842d4 span=Solution Design type=agent status=ok dur=35310ms tokens=- cost=- err=-
+2026-12-26 14:44:22,948 trace=299842d4 span=Supervisor Routing type=agent status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 14:44:22,949 trace=299842d4 span=Finalize type=agent status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 14:44:22,950 trace=299842d4 span=solution_design_workflow type=chain status=ok dur=49040ms tokens=- cost=- err=-
+2026-12-26 15:24:30,204 trace=c4191505 span=Supervisor Routing type=agent status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 15:25:13,107 trace=c4191505 span=ollama_chat type=generation status=ok dur=42894ms tokens=815 cost=0.0 err=-
+2026-12-26 15:25:13,108 trace=c4191505 span=requirements_attempt type=span status=ok dur=42900ms tokens=- cost=- err=-
+2026-12-26 15:25:13,109 trace=c4191505 span=Requirement Analysis type=agent status=ok dur=42902ms tokens=- cost=- err=-
+2026-12-26 15:25:13,111 trace=c4191505 span=Supervisor Routing type=agent status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 15:25:13,115 trace=c4191505 span=kb_search type=tool status=error dur=0ms tokens=- cost=- err=KeyError: 'text'
+2026-12-26 15:25:13,116 trace=c4191505 span=retrieval_attempt type=span status=error dur=2ms tokens=- cost=- err=KeyError: 'text'
+2026-12-26 15:25:13,118 trace=c4191505 span=kb_search type=tool status=error dur=0ms tokens=- cost=- err=KeyError: 'text'
+2026-12-26 15:25:13,119 trace=c4191505 span=retrieval_attempt type=span status=error dur=2ms tokens=- cost=- err=KeyError: 'text'
+2026-12-26 15:25:13,121 trace=c4191505 span=kb_search type=tool status=error dur=0ms tokens=- cost=- err=KeyError: 'text'
+2026-12-26 15:25:13,122 trace=c4191505 span=retrieval_attempt type=span status=error dur=2ms tokens=- cost=- err=KeyError: 'text'
+2026-12-26 15:25:13,123 trace=c4191505 span=Knowledge Retrieval type=agent status=ok dur=10ms tokens=- cost=- err=-
+2026-12-26 15:25:13,126 trace=c4191505 span=Supervisor Routing type=agent status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 15:25:39,410 trace=c4191505 span=ollama_chat type=generation status=ok dur=26279ms tokens=291 cost=0.0 err=-
+2026-12-26 15:25:39,411 trace=c4191505 span=design_attempt type=span status=ok dur=26282ms tokens=- cost=- err=-
+2026-12-26 15:25:39,412 trace=c4191505 span=Solution Design type=agent status=ok dur=26284ms tokens=- cost=- err=-
+2026-12-26 15:25:39,414 trace=c4191505 span=Supervisor Routing type=agent status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 15:25:39,416 trace=c4191505 span=Finalize type=agent status=ok dur=0ms tokens=- cost=- err=-
+2026-12-26 15:25:39,418 trace=c4191505 span=solution_design_workflow type=chain status=ok dur=69231ms tokens=- cost=- err=-

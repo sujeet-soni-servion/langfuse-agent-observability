@@ -1,0 +1,15 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Agent dashboard</title>
+<style>
+  body { font-family: sans-serif; margin: 30px; }
+  table { border-collapse: collapse; }
+  td, th { border: 1px solid #ccc; padding: 6px 12px; text-align: left; }
+  .bar { background: steelblue; height: 14px; }
+</style>
+<h1>Agent dashboard</h1>
+<p>Traces: <b>5</b> | Tokens: <b>3954</b> | Cost: <b>$0.0000</b> | Errors: <b>3</b></p>
+
+<h2>Time per stage</h2>
+<table><tr><th>Stage</th><th>Seconds</th><th style="width:300px">Chart</th></tr>
+<tr><td>Solution Design</td><td>163.393</td><td><div class="bar" style="width:100.0%"></div></td></tr><tr><td>Requirement Analysis</td><td>84.357</td><td><div class="bar" style="width:51.62828671555505%"></div></td></tr><tr><td>Knowledge Retrieval</td><td>0.018</td><td><div class="bar" style="width:0.010771601651482379%"></div></td></tr><tr><td>Finalize</td><td>0.003</td><td><div class="bar" style="width:0.0016524616169887743%"></div></td></tr><tr><td>Supervisor Routing</td><td>0.001</td><td><div class="bar" style="width:0.0007956296674390395%"></div></td></tr></table><h2>Traces</h2><table><tr><th>Request</th><th>Seconds</th><th>Success</th><th>Coverage</th></tr><tr><td>Create a REST API for orders</td><td>54.522</td><td>yes</td><td>0.6</td></tr><tr><td>Create a REST API for orders with authentication and a database.</td><td>53.271</td><td>yes</td><td>1.0</td></tr><tr><td>Build a notification service with SSO login, monitoring and GDPR compliant storage.</td><td>45.114</td><td>yes</td><td>1.0</td></tr><tr><td>Deploy a payment API on kubernetes</td><td>45.942</td><td>no</td><td>1.0</td></tr><tr><td>Create a REST API for orders</td><td>49.040</td><td>yes</td><td>1.0</td></tr></table><h2>Errors</h2><table><tr><th>Step</th><th>Error</th></tr><tr><td>design_attempt</td><td>AgentError: LLM returned no usable recommendations</td></tr><tr><td>design_attempt</td><td>AgentError: LLM returned no usable recommendations</td></tr><tr><td>design_attempt</td><td>AgentError: LLM returned no usable recommendations</td></tr></table>
